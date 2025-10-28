@@ -1,0 +1,75 @@
+# ===========================================
+# 🐍 Python
+# ===========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment folders
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+
+# ===========================================
+# 🧮 Data Science & Machine Learning
+# ===========================================
+# Large datasets
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.zip
+*.gz
+*.h5
+*.pkl
+*.sav
+
+# Logs and outputs
+*.log
+*.out
+*.txt
+
+# Jupyter Notebook autosave
+*.ipynb_checkpoints
+
+# ===========================================
+# ⚙️ System / IDE
+# ===========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ===========================================
+# 🧾 Reports / Temporary Files
+# ===========================================
+*.pdf
+*.docx
+*.pptx
+*.tmp
+*.bak
+
+# ===========================================
+# 🧰 Colab / Kaggle
+# ===========================================
+/content/
+.kaggle/
